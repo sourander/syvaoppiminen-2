@@ -26,7 +26,7 @@ Viikot ovat:
 |      3 | Video   | [Slurm](teemaviikot/03_slurm.md)                                 | Opitaan ajamaan ensimmäinen koneoppimismalli Slurm-jonojärjestelmällä Roihulla.                                           |
 |      4 | Video   | [Flower Model @ Roihu](teemaviikot/04_flower_at_roihu.md)        | Siirretään Flower Model -koulutus Roihulle ja rakennetaan hybridityönkulku lokaalin kehityksen ja etäkoulutuksen välille. |
 |      5 | Video   | [Flower ViT](teemaviikot/05_flower_vit.md)                       | Vaihdetaan Flower Modelin backboneksi aiempaa suurempi malli (esim. ViT).                                                 |
-|      6 | Video   | [Suuret kielimallit](teemaviikot/06_llm.md)                      | TODO: Syväoppiminen I kurssilta importattu osio.                                                                          |
+|      6 | Video   | [Suuret kielimallit](teemaviikot/06_llm.md)                      | Tutustutaan Transformer-arkkitehtuuriin, attention-mekanismiin sekä GPT- ja BERT-malleihin.                               |
 |      7 | Video   | [Parallelismi](teemaviikot/07_parallelismi.md)                   | Tutustutaan hajautetun oppimisen keskeisiin parallelismitekniikoihin käytännön esimerkkien avulla.                        |
 |      8 | Video   | [Kielimallin hienosäätö](teemaviikot/08_llm_ft.md)               | Harjoitellaan pienten kielimallien hienosäätöä menetelmillä kuten LoRA.                                                   |
 |      9 | Essee   | [Etiikka](teemaviikot/09_etiikka.md)                             | Pohditaan tekoälyn etiikkaa ja sen vaikutuksia yhteiskuntaan.                                                             |
